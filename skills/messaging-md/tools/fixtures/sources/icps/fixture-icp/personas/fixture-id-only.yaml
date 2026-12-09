@@ -1,0 +1,6 @@
+# Persona keyed by `id`. Carries no persona_id. Proves the resolver reads the schema's own key.
+id: fixture-id-only
+icp: fixture-icp
+name: "Fixture Id Only"
+title: "Maintenance Lead"
+pain_point: "Cannot resolve the fixture persona."

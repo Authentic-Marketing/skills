@@ -1,0 +1,9 @@
+# Evidence. A {proof.<ID>} token in MESSAGING.md matches an entry by id.
+entries:
+  - id: AC-001
+    proof_type: statistic
+    canonical_fact: "Acme serves 120 sites."
+    verification_status: verified
+    cite_ready: true
+    date: "2026-01-15"
+    source_url: https://example.com/acme-sites

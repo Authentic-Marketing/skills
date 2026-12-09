@@ -1,0 +1,12 @@
+{
+  "name": "messaging-and-design-skills",
+  "version": "1.0.0",
+  "description": "Two skills that turn a company's messaging and visual identity into files AI agents can load: MESSAGING.md and DESIGN.md.",
+  "author": {
+    "name": "Authentic Marketing",
+    "url": "https://authenticmarketing.xyz"
+  },
+  "homepage": "https://authenticmarketing.xyz",
+  "repository": "https://github.com/Authentic-Marketing/skills",
+  "license": "Apache-2.0"
+}

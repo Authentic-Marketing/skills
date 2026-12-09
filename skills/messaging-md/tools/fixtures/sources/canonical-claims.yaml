@@ -1,0 +1,33 @@
+# Fixture claims source (verification_status_floor, never_use,
+# forbidden_framings, customer_proof.verified_named). Values are fictional.
+positioning:
+  one_line: "Fixture Co helps fixture teams keep every widget in working order."
+  never_use:
+    - "generic fixture vendor"
+pillars:
+  - "Fixture Pillar One"
+  - "Fixture Pillar Two"
+proof_claims:
+  fixture_finding:
+    canonical: "Fixture finding, in the approved wording"
+    never_use:
+      - "Fixture finding, in a banned wording"
+certifications:
+  iso_9001:
+    verification_status_floor: gated
+    never_use:
+      - "ISO 9001 certified"
+  widget_safety:
+    level: "Widget Safety Grade A"
+    never_use:
+      - "Widget Safety Grade B"
+  inspection_award:
+    verification_status: pending
+    name: "Fixture inspection award"
+forbidden_framings:
+  - "best-in-class"
+  - "cutting-edge"
+customer_proof:
+  verified_named:
+    - "Fixture Bank"
+    - "Acme Fixture Corp"

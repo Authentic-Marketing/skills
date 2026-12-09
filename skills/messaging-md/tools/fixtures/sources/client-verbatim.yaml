@@ -1,0 +1,10 @@
+# Fixture client-verbatim registry
+entries:
+- id: fixture:CV-001
+  excerpt: "Fixture Pillar One"
+  sha256: 4f7f2d4260cdbe8cf14151fe82ec6f00ea6f4e6e7815bb256f9f47b4c4e47d26
+  artifact: fixture registry artifact
+  asserted_by: Fixture Contact
+  asserted_on: '2026-01-01'
+  approved_by: Fixture Approver
+  review_by: '2026-04-01'

@@ -1,0 +1,50 @@
+# Fixture manifest for messaging_md_lint.py --selftest. Every fail entry must trip the check it
+# names; every pass entry must produce zero findings. Sources default to ./sources/.
+entries:
+  - { name: fail-frontmatter-bare-statistic, file: fail-frontmatter-bare-statistic.md, expect: fail, check: 4 }
+  - { name: fail-body-bare-statistic, file: fail-body-bare-statistic.md, expect: fail, check: 4 }
+  - { name: fail-claims-missing-path, file: fail-claims-missing-path.md, expect: fail, check: 2 }
+  - { name: fail-proof-missing-atom, file: fail-proof-missing-atom.md, expect: fail, check: 2 }
+  - { name: fail-persona-missing-id, file: fail-persona-missing-id.md, expect: fail, check: 2 }
+  - { name: pass-persona-id-key, file: pass-persona-id-key.md, expect: pass }
+  - { name: fail-claims-gated-certification, file: fail-claims-gated-certification.md, expect: fail, check: 3 }
+  - { name: fail-claims-into-never-use, file: fail-claims-into-never-use.md, expect: fail, check: 3 }
+  - { name: fail-proof-gated-atom, file: fail-proof-gated-atom.md, expect: fail, check: 3 }
+  - { name: fail-verbatim-span-edited, file: fail-verbatim-span-edited.md, expect: fail, check: 5 }
+  - { name: fail-verbatim-unanchored, file: fail-verbatim-unanchored.md, expect: fail, check: 6 }
+  - { name: fail-verbatim-translated, file: fail-verbatim-translated.md, expect: fail, check: 6 }
+  - { name: fail-unratified-proposed-client-path, file: fail-unratified-proposed.md, expect: fail, check: 7,
+      args: { output_path: clients/fixture/messaging/MESSAGING.md } }
+  - { name: pass-unratified-proposed-outputs-path, file: fail-unratified-proposed.md, expect: pass,
+      args: { output_path: outputs/messaging-md/fixture/MESSAGING.md } }
+  - { name: fail-unratified-spoken-client-path, file: fail-unratified-spoken.md, expect: fail, check: 7,
+      args: { output_path: clients/fixture/messaging/MESSAGING.md } }
+  - { name: fail-section-order, file: fail-section-order.md, expect: fail, check: 9 }
+  - { name: pass-non-ascii-verbatim-span, generator: gen-non-ascii-verbatim.py, leg: pass, expect: pass }
+  - { name: fail-claims-into-duplicated-key, file: fail-claims-into-duplicated-key.md, expect: fail, check: 8,
+      args: { claims: sources/canonical-claims-duplicate-key.yaml } }
+  - { name: fail-drift-report-prescriptive, file: pass-minimal.md, expect: fail, check: 11,
+      args: { drift_report: fail-drift-report-prescriptive.yaml } }
+  - { name: pass-drift-report-clean, file: pass-minimal.md, expect: pass,
+      args: { drift_report: pass-drift-report-clean.yaml } }
+  - { name: fail-missing-precedence-stanza, file: fail-missing-precedence-stanza.md, expect: fail, check: 1 }
+  - { name: fail-ledger-unanchored-proposition, file: pass-minimal.md, expect: fail, check: 12,
+      args: { metadata: fail-ledger-unanchored-proposition.yaml } }
+  - { name: pass-minimal, file: pass-minimal.md, expect: pass }
+  - { name: fail-persona-ambiguous, file: fail-persona-ambiguous.md, expect: fail, check: 2 }
+  - { name: pass-source-duplicate-not-referenced, file: pass-minimal.md, expect: pass,
+      args: { claims: sources/canonical-claims-duplicate-key.yaml } }
+  - { name: fail-drift-report-missing-duplicate-finding, file: pass-minimal.md, expect: fail, check: 11,
+      args: { claims: sources/canonical-claims-duplicate-key.yaml, drift_report: pass-drift-report-clean.yaml } }
+  - { name: fail-envelope-text-nested, file: fail-envelope-text-nested.md, expect: fail, check: 1 }
+  - { name: pass-knowledge-block, file: pass-knowledge-block.md, expect: pass }
+  - { name: fail-knowledge-block-unresolved-token, file: fail-knowledge-block-unresolved-token.md, expect: fail, check: 2 }
+  - { name: fail-knowledge-block-literal-number, file: fail-knowledge-block-literal-number.md, expect: fail, check: 4 }
+  - { name: fail-pillar-proof-bare-statistic, file: fail-pillar-proof-bare-statistic.md, expect: fail, check: 4 }
+  - { name: fail-persona-lead-message-bare-statistic, file: fail-persona-lead-message-bare-statistic.md, expect: fail, check: 4 }
+  - { name: pass-nested-pillar-id-list, file: pass-nested-pillar-id-list.md, expect: pass }
+  - { name: fail-body-fact-beside-verbatim, file: fail-body-fact-beside-verbatim.md, expect: fail, check: 4 }
+  - { name: fail-claims-pending, file: fail-claims-pending.md, expect: fail, check: 3 }
+  - { name: fail-claims-group, file: fail-claims-group.md, expect: fail, check: 2 }
+  - { name: fail-proof-no-status, file: fail-proof-no-status.md, expect: fail, check: 3 }
+  - { name: fail-misspelled-reference, file: fail-misspelled-reference.md, expect: fail, check: 2 }

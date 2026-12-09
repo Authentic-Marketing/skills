@@ -1,0 +1,15 @@
+skill: messaging-md
+spoken_ledger:
+  - proposition: "We sort of check the widget every month."
+    element: pillars
+    field: white_space
+    speaker: CTO
+    side: client
+    confidence: close_paraphrase
+  - proposition: "Anchored one."
+    element: pillars
+    field: headline
+    speaker: CTO
+    side: client
+    anchor: { file: transcripts/fixture.txt, start_line: 3, end_line: 4 }
+    confidence: maybe

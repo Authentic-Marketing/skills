@@ -1,0 +1,19 @@
+# Approved facts. A {claims.<path>} token in MESSAGING.md must resolve here.
+# Mark anything not yet approved with `verification_status: gated`; the linter refuses it.
+positioning:
+  one_line: "Acme helps facilities teams keep every widget on schedule."
+pillars:
+  - "Every widget, on schedule"
+proof_claims:
+  sites_served:
+    canonical: "Acme serves 120 sites"
+    never_use:
+      - "Acme serves hundreds of sites"
+certifications:
+  iso_9001:
+    verification_status: gated
+    canonical: "ISO 9001 certified"
+forbidden_framings:
+  - "best-in-class"
+customer_proof:
+  verified_named: []

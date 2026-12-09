@@ -1,0 +1,16 @@
+{
+  "name": "authentic-marketing-skills",
+  "owner": {
+    "name": "Authentic Marketing"
+  },
+  "metadata": {
+    "description": "Skills by Authentic Marketing."
+  },
+  "plugins": [
+    {
+      "name": "messaging-and-design-skills",
+      "source": "./",
+      "description": "Two skills that turn a company's messaging and visual identity into files AI agents can load: MESSAGING.md and DESIGN.md."
+    }
+  ]
+}

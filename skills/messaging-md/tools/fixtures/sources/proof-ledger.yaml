@@ -1,0 +1,23 @@
+meta:
+  client: fixture
+entries:
+- id: CE-001
+  proof_type: statistic
+  canonical_fact: "Fixture statistic, cite ready."
+  verification_status: verified
+  cite_ready: true
+  date: "2026-01-01"
+  source_url: https://example.invalid/ce-001
+- id: CE-002
+  proof_type: certification
+  canonical_fact: "Fixture gated claim."
+  verification_status: gated
+  cite_ready: false
+- id: CE-003
+  proof_type: statistic
+  canonical_fact: "Fixture statistic, verified but not cite ready."
+  verification_status: verified
+  cite_ready: false
+- id: CE-004
+  proof_type: statistic
+  canonical_fact: "Fixture statistic with no verification status."

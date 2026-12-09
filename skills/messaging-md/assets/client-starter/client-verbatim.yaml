@@ -1,0 +1,8 @@
+# Wording that must never change. sha256 is of the UTF-8 text with LF line endings:
+#   python3 -c "import hashlib,sys; print(hashlib.sha256(sys.argv[1].encode()).hexdigest())" "Every widget, on schedule"
+entries:
+  - id: acme:CV-001
+    excerpt: "Every widget, on schedule"
+    sha256: ce1ebed3ec0ac8216aa11c6b401c0d86ac5111f1bca2523c9ab8c442db176a09
+    artifact: CLIENT.md
+    approved_by: Example Approver

@@ -1,0 +1,11 @@
+client: fixture
+date: 2026-09-03
+vocabularies:
+  - element: pillars
+    name: framework.yaml pillars
+    file: messaging/framework.yaml
+    line_range: [10, 40]
+    provenance: compiled
+    status: unresolved
+already_resolved: []
+findings: []
