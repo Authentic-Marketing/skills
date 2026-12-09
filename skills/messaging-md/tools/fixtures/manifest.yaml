@@ -48,3 +48,7 @@ entries:
   - { name: fail-claims-group, file: fail-claims-group.md, expect: fail, check: 2 }
   - { name: fail-proof-no-status, file: fail-proof-no-status.md, expect: fail, check: 3 }
   - { name: fail-misspelled-reference, file: fail-misspelled-reference.md, expect: fail, check: 2 }
+  # The annotated example must stay valid against the starter folder.
+  - { name: pass-annotated-example, file: ../../examples/acme-rat-traps/MESSAGING.md, expect: pass,
+      args: { claims: ../../assets/client-starter/canonical-claims.yaml, proof: ../../assets/client-starter/proof-ledger.yaml,
+              personas: ../../assets/client-starter/icps, registry: ../../assets/client-starter/client-verbatim.yaml } }

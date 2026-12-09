@@ -1,19 +1,23 @@
 # Approved facts. A {claims.<path>} token in MESSAGING.md must resolve here.
-# Mark anything not yet approved with `verification_status: gated`; the linter refuses it.
+# Anything not yet approved carries `verification_status: gated` or `pending`; the linter refuses it.
 positioning:
-  one_line: "Acme helps facilities teams keep every widget on schedule."
+  one_line: "Acme Rat Traps makes a better rat trap for restaurant kitchens: one that tells you when it has caught something."
+  tagline: "A better rat trap"
 pillars:
-  - "Every widget, on schedule"
+  - "A better rat trap"
 proof_claims:
-  sites_served:
-    canonical: "Acme serves 120 sites"
+  kitchens_served:
+    canonical: "Acme traps are in 340 restaurant kitchens"
     never_use:
-      - "Acme serves hundreds of sites"
+      - "Acme traps are in thousands of kitchens"
+  check_time:
+    canonical: "Kitchens using Acme alerts spend 2 hours less a week checking traps"
 certifications:
-  iso_9001:
+  humane_seal:
     verification_status: gated
-    canonical: "ISO 9001 certified"
+    canonical: "Certified humane by the National Humane Trap Council"
 forbidden_framings:
+  - "pest-free guarantee"
   - "best-in-class"
 customer_proof:
   verified_named: []

@@ -1,11 +1,15 @@
 ---
+# MESSAGING.md template. For a filled-in, annotated version, see examples/acme-rat-traps/MESSAGING.md in this skill's folder.
+# Header (required): spec version, client folder name, company name, one-line description, date facts were checked.
 version: "alpha"
 client: <slug>
 name: <Company>
 description: <one sentence: what the company is and the frame it owns>
 last_verified: <YYYY-MM-DD>
+# Plain strings without their own provenance count as compiled from the client folder.
 provenance_default: compiled
 
+# precedence (required): which files win on which surface, the fact, proof, persona and voice sources, and two fixed sentences.
 precedence:
   surfaces:
     - surface: website
@@ -21,6 +25,7 @@ precedence:
   page_framework: "MESSAGING.md is the company-level messaging source. A per-page messaging framework derives from it and wins on per-page wording; MESSAGING.md wins on category, pillar identity, vocabulary, and claim references."
   guardrails_boundary: "Guardrails in this file carry the messaging frame only: frame, altitude, lead order, and never-framings. Tone, register, and sentence-level style are voice and live in the file named under precedence.voice; this file never carries them."
 
+# positioning (required): the positioning statement, with the one-line version as a claims reference.
 positioning:
   one_line:
     text: <one sentence; facts as references, e.g. "{claims.positioning.one_line}">
@@ -33,6 +38,7 @@ positioning:
   unlike: <the alternative classes>
   proves: <what it demonstrates>
 
+# knowledge_block (optional): the reusable self-description, as claims references only. A named person fills publish.
 knowledge_block:
   sentences: ["{claims.positioning.one_line}"]
   publish: { by: "", date: "", record: "" }
@@ -40,11 +46,13 @@ knowledge_block:
   provenance: compiled
   source: <repo path>#<locator>
 
+# big_idea (optional): the one idea behind the messaging, with alternate lines and where each fits.
 big_idea:
   text: <the one idea>
   alternate_expressions:
     - { text: <line>, best_use: <where it goes> }
 
+# category (required): the buyer's frame, the company's claim, the altitude ladder, and what it owns and refuses.
 category:
   buyer_frame: <the door>
   strategic_frame: <the claim>
@@ -58,20 +66,24 @@ category:
   own: [<phrase>]
   do_not_own: [<phrase>]
 
+# themes (optional): company-level themes above the pillars, never a second pillar set.
 themes:
   - { id: <kebab>, name: <name>, focus_areas: [<area>] }
 
+# core_insight (required): the problem the company exists for, the shift in buyer framing, and why now.
 core_insight:
   gap: <the structural problem>
   from_to:
     - { from: <old frame>, to: <new frame>, why: <why it matters> }
   why_now: <the timing>
 
+# narrative_arc (optional): the story step by step, with what to avoid, plus a one-paragraph spoken version.
 narrative_arc:
   steps:
     - { step: 1, say: <what to say>, avoid: <what not to do> }
   field_arc: <one spoken paragraph>
 
+# pillars (required): the core messages, each with its name, headline, proof references, proof gaps, hooks and personas.
 pillars:
   - id: <kebab>
     name:
@@ -87,20 +99,25 @@ pillars:
     hooks: { cold: <line>, warm: <line> }
     personas: ["{persona.<persona_id>}"]
 
+# personas (required): routing only, a persona reference with its lead message and pillars.
 personas:
   - ref: "{persona.<persona_id>}"
     lead_message: <line>
     pillars: [<pillar id>]
 
+# use_cases (optional): buyer problems and the value delivered, mapped to personas and pillars.
 use_cases:
   - { id: <kebab>, buyer_problem: <problem>, value: <value>, personas: ["{persona.<id>}"], pillars: [<pillar id>] }
 
+# contrast_classes (optional): alternatives as classes, never brands, and where the company differs.
 contrast_classes:
   - { class: <class of alternative>, they_claim: <what they can claim>, we_differ: <where we differ>, name_on_owned_pages: true }
 
+# objections (optional): each objection with its response and proof references.
 objections:
   - { objection: <objection>, response: <response with references>, proof: ["{proof.<ATOM-ID>}"] }
 
+# vocabulary (required): owned terms, plant words, words to favor and avoid, acronyms, banned framings and terminology.
 vocabulary:
   owned_terms: [<term>]
   plant_words: [<word>]
@@ -113,6 +130,7 @@ vocabulary:
   terminology:
     - { term: <term>, definition: <definition>, versus: <what it is not> }
 
+# boilerplate (optional): the tagline and approved about-text at set lengths, with facts as references.
 boilerplate:
   tagline: <line>
   words_25: <text with references>
@@ -120,22 +138,27 @@ boilerplate:
   words_100: <text with references>
   approved_short: <text with references>
 
+# guardrails (required): messaging frame only, what to always lead with and what never to say. Tone lives in the voice file.
 guardrails:
   always: [<frame rule>]
   never: [<never-framing>]
   editorial_direction: <one line>
 
+# proof_architecture (optional): proof that exists as references, proof still needed, and what to build first.
 proof_architecture:
   available: ["{proof.<ATOM-ID>}"]
   needed: [<gap>]
   build_priority: [<asset>]
 
+# keyword_clusters (optional): search topics, their role, and the answer a page should give.
 keyword_clusters:
   - { cluster: <cluster>, role: <role>, answer_spine: <spine> }
 
+# segments (optional): an ICP reference with its entry angle and pain variant.
 segments:
   - { icp: "{icp.<icp_id>}", entry_angle: <angle>, pain_variant: <variant> }
 
+# gtm_annex (optional): a path to go-to-market material this file never carries, or null.
 gtm_annex: null
 ---
 

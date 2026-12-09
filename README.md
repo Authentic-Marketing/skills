@@ -37,7 +37,7 @@ mkdir -p clients
 cp -R skills/messaging-md/assets/client-starter clients/acme
 ```
 
-The self-test should end with `38 entries, 0 mismatches`. Then start Claude Code in the same directory and run:
+The self-test should end with `39 entries, 0 mismatches`. Then start Claude Code in the same directory and run:
 
 ```
 /messaging-and-design-skills:messaging-md --from-client acme
@@ -63,7 +63,7 @@ Results go to a dated folder under `outputs/design-md/`.
 
 ## Every fact in MESSAGING.md is a reference
 
-`messaging-md` doesn't write a fact into the file as literal text. It writes a reference, such as `{claims.proof_claims.sites_served.canonical}`, that points to an approved entry in your claims file or proof ledger. The linter refuses references that are missing, banned or still awaiting approval. Client wording you have marked as protected is carried word for word.
+`messaging-md` doesn't write a fact into the file as literal text. It writes a reference, such as `{claims.proof_claims.kitchens_served.canonical}`, that points to an approved entry in your claims file or proof ledger. The linter refuses references that are missing, banned or still awaiting approval. Client wording you have marked as protected is carried word for word.
 
 The check for literal facts matches patterns such as numbers with units and certification names. It can miss a fact written another way, so a person still needs to review the file.
 

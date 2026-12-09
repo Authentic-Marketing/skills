@@ -1,4 +1,4 @@
-# Acme Widget Care (fictional example)
+# Acme Rat Traps (fictional example)
 
 Replace everything in this folder with your client's own facts.
 
@@ -12,7 +12,7 @@ Replace everything in this folder with your client's own facts.
 
 These spans are the client's own words. Carry them exactly.
 
-- "Every widget, on schedule"
+- "A better rat trap"
 
 ## Voice
 

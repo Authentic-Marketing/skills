@@ -1,9 +1,16 @@
 # Evidence. A {proof.<ID>} token in MESSAGING.md matches an entry by id.
+# Only entries with verification_status verified or approved can be referenced.
 entries:
-  - id: AC-001
+  - id: ART-001
     proof_type: statistic
-    canonical_fact: "Acme serves 120 sites."
+    canonical_fact: "Acme traps are in 340 restaurant kitchens."
     verification_status: verified
     cite_ready: true
-    date: "2026-01-15"
-    source_url: https://example.com/acme-sites
+    date: "2026-11-30"
+    source_url: https://example.com/acme-kitchens
+  - id: ART-002
+    proof_type: customer_survey
+    canonical_fact: "Kitchens using Acme alerts spend 2 hours less a week checking traps."
+    verification_status: verified
+    cite_ready: false
+    date: "2026-10-15"

@@ -1,29 +1,31 @@
-# Acme Widget Care positioning (fictional example)
+# Acme Rat Traps positioning (fictional example)
 
 ## Who it is for
 
-Facilities teams that look after widgets across several buildings.
+Restaurant kitchens, and the pest control companies that service them.
 
 ## The problem
 
-Widgets fail when nobody owns the service schedule. Records sit in paper logs and personal
-spreadsheets, so a manager cannot show when a widget was last serviced.
+A snap trap works, but nobody knows it has worked. Staff check every trap by hand, and a catch
+behind the walk-in cooler is found by smell, often during service and sometimes by a health
+inspector.
 
 ## Category
 
-Buyers look for maintenance software. Acme calls what it does scheduled widget care.
-Acme does not sell general facilities management software.
+Buyers look for rat traps. Acme calls what it makes a monitored trap: a trap that reports.
+Acme is not an exterminator and does not sell poison.
 
-## Pillar: Every widget, on schedule
+## Pillar: A better rat trap
 
-Each widget has an owner, a service date and a record. Paper logs cannot show a missed service
-until the widget fails.
+The same proven snap mechanism, with a sensor that sends a phone alert the moment it fires.
+Staff check the trap that caught something, not all of them.
 
 ## Alternatives
 
-Spreadsheets, paper logs, and calling a repair company after a breakdown.
+Plain snap traps checked by hand, glue boards, poison bait stations, and calling an exterminator
+after someone sees a rat.
 
 ## Words
 
-Say "service record". Avoid "smart widgets". Lead with the missed service, then show the record.
-Never present Acme as a repair company.
+Say "monitored trap" and "catch alert". Avoid "smart trap" and "pest-free". Lead with the catch
+nobody found, then show the alert. Never promise a kitchen free of rats.
