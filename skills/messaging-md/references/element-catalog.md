@@ -153,7 +153,8 @@ Used for: sales content, FAQs.
 ```yaml
 vocabulary:
   owned_terms: [...]
-  plant_words: [...]                 # words carried above the fold everywhere (e.g. schedule, record)
+  for_humans: [...]                  # plain words that land with human readers (e.g. alert, fired)
+  for_machines: [...]                # literal terms search and AI answer engines must see to match buyer questions
   favor: [...]
   avoid: [{ avoid, use_instead }]
   acronyms: [{ term, spell_out_first: true }]

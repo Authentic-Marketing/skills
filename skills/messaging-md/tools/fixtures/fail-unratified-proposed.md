@@ -92,7 +92,8 @@ personas:
 
 vocabulary:
   owned_terms: [widget upkeep]
-  plant_words: [schedule, record]
+  for_humans: [schedule, record]
+  for_machines: [widget maintenance software, widget service log]
   favor: [schedule, service, record]
   avoid:
     - { avoid: smart widgets, use_instead: widget upkeep with evidence }
@@ -139,7 +140,7 @@ Contrast classes are named as classes on owned pages. Objections route to the pi
 
 ## Vocabulary and Boilerplate
 
-Own widget upkeep; plant schedule and record above the fold; spell WMP out on first use.
+Own widget upkeep. Say schedule and record to people, and use widget maintenance software where search and AI engines read. Spell WMP out on first use.
 
 ## Do's and Don'ts
 

@@ -145,7 +145,8 @@ You are a messaging extraction engine. Read the SOURCES, PASS1, and PASS2 and fi
 vocabulary, boilerplate, guardrails, proof_architecture, keyword_clusters, gtm_annex.
 
 RULES (Pass 1 rules apply unchanged)
-- VOCABULARY: owned_terms, plant_words, favor, avoid {avoid, use_instead}, acronyms
+- VOCABULARY: owned_terms, for_humans (plain words that land with readers), for_machines (literal
+  terms search and AI answer engines must see to match buyer questions), favor, avoid {avoid, use_instead}, acronyms
   {term, spell_out_first}, terminology {term, definition, versus}. banned_framings is always
   the reference {claims.forbidden_framings} when that path exists, else omitted and logged.
 - BOILERPLATE: carry the source's approved lengths; every fact inside becomes a reference.

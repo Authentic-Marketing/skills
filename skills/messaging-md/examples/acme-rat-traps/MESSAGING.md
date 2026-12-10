@@ -208,12 +208,15 @@ contrast_classes:
 objections:
   - { objection: Another device to charge, response: "The app warns before the battery runs low. [NEEDS SOURCE: battery life]", proof: [] }
 
-# Vocabulary (required). Terms Acme owns, plant words to repeat everywhere, words to favor,
-# and swaps to make. The owned terms and the avoid pairs come from the positioning document.
+# Vocabulary (required). Terms Acme owns, words for people and words for machines, words to
+# favor, and swaps to make. for_humans are the plain words that land with a kitchen manager
+# reading the page. for_machines are the literal terms search engines and AI answer engines must
+# see to match the page to the questions buyers type, even when people would say it differently. The owned terms and the avoid pairs come from the positioning document.
 # Read for every draft and any terminology check.
 vocabulary:
   owned_terms: [monitored trap, catch alert]
-  plant_words: [alert, fired]
+  for_humans: [alert, fired]
+  for_machines: [rat trap for restaurants, monitored rat trap]
   favor: [kitchen, check, alert, catch]
   avoid:
     - { avoid: smart trap, use_instead: monitored trap }
@@ -305,7 +308,7 @@ Name classes, never brands: plain snap traps and poison bait stations. The charg
 ## Vocabulary and Boilerplate
 <!-- Which words to use and which to avoid, and how the boilerplate is used. Protected client wording is carried exactly. -->
 
-Say monitored trap and catch alert. Never say smart trap or pest-free. The tagline is the client's own wording and is carried exactly.
+Say monitored trap and catch alert. Write alert and fired for people, and make sure rat trap for restaurants appears where search and AI engines read. Never say smart trap or pest-free. The tagline is the client's own wording and is carried exactly.
 
 ## Do's and Don'ts
 <!-- The guardrails in plain words, and what this file never carries: voice rules, go-to-market material and literal facts. -->

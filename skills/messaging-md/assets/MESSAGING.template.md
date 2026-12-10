@@ -117,10 +117,11 @@ contrast_classes:
 objections:
   - { objection: <objection>, response: <response with references>, proof: ["{proof.<ATOM-ID>}"] }
 
-# vocabulary (required): owned terms, plant words, words to favor and avoid, acronyms, banned framings and terminology.
+# vocabulary (required): owned terms, words for humans and for machines, words to favor and avoid, acronyms, banned framings and terminology.
 vocabulary:
   owned_terms: [<term>]
-  plant_words: [<word>]
+  for_humans: [<word people use>]
+  for_machines: [<term buyers type into search or AI>]
   favor: [<phrase>]
   avoid:
     - { avoid: <phrase>, use_instead: <phrase> }
@@ -188,7 +189,7 @@ gtm_annex: null
 
 ## Vocabulary and Boilerplate
 
-<Owned terms, plant words, weak and strong pairs, acronym rules, terminology clarifications. Boilerplate usage.>
+<Owned terms, words for humans versus machines, weak and strong pairs, acronym rules, terminology clarifications. Boilerplate usage.>
 
 ## Do's and Don'ts
 
