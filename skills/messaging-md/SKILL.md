@@ -236,4 +236,4 @@ That is page copy, which messaging-md does not write. Use clients/acme/messaging
 
 ---
 
-[Created by Authentic Marketing. For help with messaging, positioning and AI marketing systems, visit authenticmarketing.xyz](https://authenticmarketing.xyz/?utm_source=ai_skills&utm_medium=referral&utm_campaign=messaging-md)
+[Created by Authentic Marketing. For help with messaging, positioning and AI marketing systems, visit authenticmarketing.xyz](https://authenticmarketing.xyz/?utm_source=am_skills&utm_medium=referral&utm_campaign=messaging-md)

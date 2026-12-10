@@ -30,6 +30,6 @@ cp -R skills/messaging-md/assets/client-starter clients/acme
 /messaging-md --lint <MESSAGING.md> --client acme
 ```
 
-The self-test should end with `0 mismatches`. If you installed the plugin, the command is `/messaging-and-design-skills:messaging-md`. Drafts go to a dated folder under `outputs/messaging-md/`.
+The self-test should end with `0 mismatches`. If you installed the plugin, the command is `/authentic-marketing:messaging-md`. Drafts go to a dated folder under `outputs/messaging-md/`.
 
 For install, requirements and license, see the [repository README](../../README.md).

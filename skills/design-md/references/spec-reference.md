@@ -184,6 +184,9 @@ This example lints without errors on CLI 0.4.0. Note what is NOT here: borders, 
 
 #### components.knowledge-block (optional)
 
+The knowledge block idea comes from Christopher Penn of Trust Insights ([Almost Timely News, 2025-03-02](https://www.christopherspenn.com/2025/03/almost-timely-news-%F0%9F%97%9E%EF%B8%8F-how-to-optimize-your-marketing-for-ai-2025-03-02/)). DESIGN.md carries only how the block looks.
+
+
 ```yaml
 components:
   knowledge-block:

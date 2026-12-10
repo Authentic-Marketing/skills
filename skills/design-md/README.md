@@ -21,6 +21,6 @@ The skill reads the site through the Firecrawl MCP server, or from HTML and CSS 
 /design-md --apply ./site/index.html --design <path to DESIGN.md>
 ```
 
-If you installed the plugin, the command is `/messaging-and-design-skills:design-md`. Each run writes `DESIGN.md` and `metadata.yaml`, plus any exports, to a dated folder under `outputs/design-md/`. Pass `--out` to write somewhere else.
+If you installed the plugin, the command is `/authentic-marketing:design-md`. Each run writes `DESIGN.md` and `metadata.yaml`, plus any exports, to a dated folder under `outputs/design-md/`. Pass `--out` to write somewhere else.
 
 For install, requirements and license, see the [repository README](../../README.md).

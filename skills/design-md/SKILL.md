@@ -661,4 +661,4 @@ Phases 1 and 2 are skipped. Paste the page's HTML source, its CSS, or both, and 
 
 ---
 
-[Created by Authentic Marketing. For help with design systems, messaging and AI marketing systems, visit authenticmarketing.xyz](https://authenticmarketing.xyz/?utm_source=ai_skills&utm_medium=referral&utm_campaign=design-md)
+[Created by Authentic Marketing. For help with design systems, messaging and AI marketing systems, visit authenticmarketing.xyz](https://authenticmarketing.xyz/?utm_source=am_skills&utm_medium=referral&utm_campaign=design-md)

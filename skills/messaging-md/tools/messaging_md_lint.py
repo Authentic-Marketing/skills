@@ -11,7 +11,7 @@ Checks (spec section 10):
   4 literal-fact scan       8 duplicate keys              12 meaning-ledger anchoring
 
 Exit status is non-zero on any finding. --selftest runs tools/fixtures/manifest.yaml and
-proves every fail entry trips the check it names (the red leg) and every pass entry passes.
+proves every fail entry trips the check it names and every pass entry passes.
 Requires PyYAML. Never writes anything except in --selftest temp files.
 
 Copyright 2026 Authentic Marketing. Licensed under the Apache License, Version 2.0.

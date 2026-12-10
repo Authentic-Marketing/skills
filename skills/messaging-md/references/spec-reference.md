@@ -155,6 +155,8 @@ decision for whoever owns the linter, not for a run.
 
 ## 5a. Knowledge block (optional element, `knowledge_block`)
 
+The knowledge block idea comes from Christopher Penn of Trust Insights ([Almost Timely News, 2025-03-02](https://www.christopherspenn.com/2025/03/almost-timely-news-%F0%9F%97%9E%EF%B8%8F-how-to-optimize-your-marketing-for-ai-2025-03-02/)). This spec adds the reference-only and publish rules.
+
 The company's short self-description, reused unchanged on every surface that carries it: what
 the company does and for whom, how it differs, and its key expertise. In this file it carries no free text: every sentence is a reference.
 
@@ -197,7 +199,7 @@ precedence:
   facts: clients/<slug>/canonical-claims.yaml
   proof: clients/<slug>/proof-ledger.yaml
   personas: clients/<slug>/icps/
-  voice: <repo path of the voice precedence matrix or voice base>
+  voice: <repo path of the client voice file>
   page_framework: "MESSAGING.md is the company-level messaging source. A per-page messaging framework derives from it and wins on per-page wording; MESSAGING.md wins on category, pillar identity, vocabulary, and claim references."
   guardrails_boundary: "Guardrails in this file carry the messaging frame only: frame, altitude, lead order, and never-framings. Tone, register, and sentence-level style are voice and live in the file named under precedence.voice; this file never carries them."
 ```
